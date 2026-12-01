@@ -1,0 +1,20 @@
+{
+  "meta.title": "Statistic",
+  "meta.description": "Highlight key metrics with grouping, precision, prefix/suffix, trend, and custom formatting.",
+  "props.title": "Metric title.",
+  "props.value": "Value; non-numeric text is rendered as-is.",
+  "props.precision": "Fixed decimal places; a negative number leaves it unformatted.",
+  "props.prefix": "Prefix.",
+  "props.suffix": "Suffix.",
+  "props.groupSeparator": "Thousands separator.",
+  "props.decimalSeparator": "Decimal separator.",
+  "props.formatter": "Custom value formatter; takes precedence over the built-in formatting.",
+  "props.trend": "Trend direction.",
+  "props.trendLabel": "Accessible label for the trend.",
+  "slots.default": "Custom value content; takes precedence over the formatted value.",
+  "slots.title": "Custom title.",
+  "slots.prefix": "Custom prefix.",
+  "slots.suffix": "Custom suffix.",
+  "examples.BasicDemo": "Basic values",
+  "examples.FeaturesDemo": "Trend and custom formatting"
+}
