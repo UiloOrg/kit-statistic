@@ -161,16 +161,16 @@ import { UStatistic } from '@uilo/kit-statistic';
 
 | 属性                | 类型                        | 默认值 | 说明                                 |
 | ------------------- | --------------------------- | ------ | ------------------------------------ |
-| `title?`            | `string`                    | `—`    | 指标名称。                           |
+| `title?`            | `string`                    | `''`   | 指标名称。                           |
 | `value?`            | `number \| string`          | `—`    | 数值；非数字文本原样展示。           |
 | `precision?`        | `number`                    | `-1`   | 固定小数位；负数表示不固定。         |
-| `prefix?`           | `string`                    | `—`    | 前缀。                               |
-| `suffix?`           | `string`                    | `—`    | 后缀。                               |
+| `prefix?`           | `string`                    | `''`   | 前缀。                               |
+| `suffix?`           | `string`                    | `''`   | 后缀。                               |
 | `groupSeparator?`   | `string`                    | `','`  | 千分位分隔符。                       |
 | `decimalSeparator?` | `string`                    | `'.'`  | 小数分隔符。                         |
 | `formatter?`        | `(value: number) => string` | `—`    | 自定义数值格式化，优先于内置格式化。 |
 | `trend?`            | `StatisticTrend`            | `—`    | 趋势方向。                           |
-| `trendLabel?`       | `string`                    | `—`    | 趋势的无障碍文案。                   |
+| `trendLabel?`       | `string`                    | `''`   | 趋势的无障碍文案。                   |
 
 ### 插槽
 

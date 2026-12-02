@@ -65,9 +65,10 @@ export interface Slots {
 </script>
 
 <script setup lang="ts">
+import { useComponentProps } from '@uilo/kit-config';
 import { computed } from 'vue';
 
-const props = withDefaults(defineProps<Props>(), {
+const rawProps = withDefaults(defineProps<Props>(), {
   title: '',
   value: undefined,
   precision: -1,
@@ -78,6 +79,7 @@ const props = withDefaults(defineProps<Props>(), {
   trend: undefined,
   trendLabel: '',
 });
+const props = useComponentProps('UStatistic', rawProps);
 defineSlots<Slots>();
 
 const numeric = computed(() => {

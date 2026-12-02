@@ -167,16 +167,16 @@ import { UStatistic } from '@uilo/kit-statistic';
 
 | Prop                | Type                        | Default | Description                                                            |
 | ------------------- | --------------------------- | ------- | ---------------------------------------------------------------------- |
-| `title?`            | `string`                    | `—`     | Metric title.                                                          |
+| `title?`            | `string`                    | `''`    | Metric title.                                                          |
 | `value?`            | `number \| string`          | `—`     | Value; non-numeric text is rendered as-is.                             |
 | `precision?`        | `number`                    | `-1`    | Fixed decimal places; a negative number leaves it unformatted.         |
-| `prefix?`           | `string`                    | `—`     | Prefix.                                                                |
-| `suffix?`           | `string`                    | `—`     | Suffix.                                                                |
+| `prefix?`           | `string`                    | `''`    | Prefix.                                                                |
+| `suffix?`           | `string`                    | `''`    | Suffix.                                                                |
 | `groupSeparator?`   | `string`                    | `','`   | Thousands separator.                                                   |
 | `decimalSeparator?` | `string`                    | `'.'`   | Decimal separator.                                                     |
 | `formatter?`        | `(value: number) => string` | `—`     | Custom value formatter; takes precedence over the built-in formatting. |
 | `trend?`            | `StatisticTrend`            | `—`     | Trend direction.                                                       |
-| `trendLabel?`       | `string`                    | `—`     | Accessible label for the trend.                                        |
+| `trendLabel?`       | `string`                    | `''`    | Accessible label for the trend.                                        |
 
 ### Slots
 
