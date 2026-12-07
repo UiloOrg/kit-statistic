@@ -186,8 +186,8 @@ const formatted = computed(() => {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 16px;
-  height: 16px;
+  width: var(--uilo-size-16);
+  height: var(--uilo-size-16);
   color: var(--uilo-color-text-muted);
 }
 
@@ -200,7 +200,7 @@ const formatted = computed(() => {
 }
 
 .u-statistic__trend svg {
-  width: 12px;
-  height: 12px;
+  width: var(--uilo-size-12);
+  height: var(--uilo-size-12);
 }
 </style>

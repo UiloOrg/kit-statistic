@@ -57,7 +57,7 @@ import { UStatistic } from '@uilo/kit-statistic';
 
 .demo-item {
   display: grid;
-  flex: 1 1 220px;
+  flex: 1 1 var(--uilo-size-220);
   gap: var(--uilo-space-3);
   min-width: 0;
 }
