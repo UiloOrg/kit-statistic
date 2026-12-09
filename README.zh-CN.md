@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/uilo-kit-lockup-dark.svg" />
+    <img src="./assets/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
+  </picture>
+</p>
+
 # UStatistic 统计数值
 
 [English](https://github.com/UiloOrg/kit-statistic/blob/main/README.md) | 简体中文
@@ -65,7 +72,7 @@ import { UStatistic } from '@uilo/kit-statistic';
 
 .demo-item {
   display: grid;
-  flex: 1 1 220px;
+  flex: 1 1 var(--uilo-size-220);
   gap: var(--uilo-space-3);
   min-width: 0;
 }
@@ -135,7 +142,7 @@ import { UStatistic } from '@uilo/kit-statistic';
 
 .demo-item {
   display: grid;
-  flex: 1 1 220px;
+  flex: 1 1 var(--uilo-size-220);
   gap: var(--uilo-space-3);
   min-width: 0;
 }
