@@ -16,7 +16,7 @@
 - 分类：数据展示
 - 起始版本：0.2.0
 - 仓库：[UiloOrg/kit-statistic](https://github.com/UiloOrg/kit-statistic)
-- 文档：[uilo.dev/zh-CN/components/statistic](https://uilo.dev/zh-CN/components/statistic)
+- 文档：[uiloorg.github.io/kit/zh-CN/components/statistic](https://uiloorg.github.io/kit/zh-CN/components/statistic)
 
 ## 安装
 
