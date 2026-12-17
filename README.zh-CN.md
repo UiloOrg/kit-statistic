@@ -13,7 +13,7 @@
 
 突出展示关键指标，支持千分位、精度、前后缀、趋势与自定义格式化。
 
-- 分类：数据展示
+- 分类：数据
 - 起始版本：0.2.0
 - 仓库：[UiloOrg/kit-statistic](https://github.com/UiloOrg/kit-statistic)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/statistic](https://uiloorg.github.io/kit/zh-CN/components/statistic)
@@ -32,7 +32,7 @@ import { UStatistic } from '@uilo/kit-statistic';
 
 ## 示例
 
-### 基础用法
+### BasicDemo
 
 ```vue
 <script setup lang="ts">
