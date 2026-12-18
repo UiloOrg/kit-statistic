@@ -2,7 +2,7 @@ import { mount } from '@vue/test-utils';
 import { describe, expect, it } from 'vitest';
 import { h } from 'vue';
 
-import UStatistic from '../src/UStatistic.vue';
+import { UStatistic } from '../src';
 
 describe('UStatistic', () => {
   it('按千分位格式化整数', () => {
@@ -37,6 +37,11 @@ describe('UStatistic', () => {
 
   it('非数字文本原样展示', () => {
     expect(mount(UStatistic, { props: { value: 'v0.2.0' } }).text()).toBe('v0.2.0');
+  });
+
+  it('未提供数值时不渲染 NaN', () => {
+    const wrapper = mount(UStatistic);
+    expect(wrapper.find('.u-statistic__value').text()).toBe('');
   });
 
   it('趋势提供方向类名与无障碍名称', () => {
