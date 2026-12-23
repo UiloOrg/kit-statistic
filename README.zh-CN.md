@@ -9,8 +9,6 @@
 
 [English](https://github.com/UiloOrg/kit-statistic/blob/main/README.md) | 简体中文
 
-> 自动生成，请修改组件 `<script>` 块的 TSDoc、`src/i18n/*.json` 文案或 `package.json` 的 `uilo` 后运行 `pnpm docs:gen`。
-
 突出展示关键指标，支持千分位、精度、前后缀、趋势与自定义格式化。
 
 - 分类：数据
