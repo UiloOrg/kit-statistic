@@ -12,7 +12,6 @@ English | [简体中文](https://github.com/UiloOrg/kit-statistic/blob/main/READ
 Highlight key metrics with grouping, precision, prefix/suffix, trend, and custom formatting.
 
 - Category: Data
-- Since: 0.2.0
 - Repository: [UiloOrg/kit-statistic](https://github.com/UiloOrg/kit-statistic)
 - Documentation: [uiloorg.github.io/kit/components/statistic](https://uiloorg.github.io/kit/components/statistic)
 
