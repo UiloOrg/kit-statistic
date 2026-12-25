@@ -1,7 +1,7 @@
 {
   "name": "@uilo/kit-statistic",
   "version": "1.0.0",
-  "description": "Uilo 统计数值组件",
+  "description": "Statistic value component for Uilo",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
